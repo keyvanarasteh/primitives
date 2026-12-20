@@ -1,7 +1,7 @@
 <p align="center">
   <img src="assets/cover.png" alt="@tgstack/primitives" width="100%" />
 </p>
-<!-- COVER_IMAGE_PROMPT: Minimalist modern dark tech banner (16:9, 1600x900) for @tgstack/primitives: crisp glowing OKLCH color spectrum arc intersecting geometric UUIDv7 crystalline blocks and WCAG contrast ratio lines on a deep obsidian #0B0F17 background, refined minimalist tech design -->
+<!-- COVER_IMAGE_PROMPT: Apple-style minimalist product hero cover (16:9, 1600x900) on a clean #F5F5F7 off-white background: centered bold tight-tracked SF Pro sans-serif title "@tgstack/primitives" in #1D1D1F with subtle #86868B subtitle "UUIDv7 IDs and OKLCH color math", and below it a minimalist vector overlapping color-wheel arc and precision geometric cube in #0071E3 Apple blue and #D2D2D7 hairlines, generous whitespace -->
 
 # @tgstack/primitives
 
