@@ -1,15 +1,56 @@
-# Public npm / Bun Plan: `@tgstack/primitives`
+<p align="center">
+  <img src="assets/cover.png" alt="@tgstack/primitives" width="100%" />
+</p>
+<!-- COVER_IMAGE_PROMPT: Minimalist modern dark tech banner (16:9, 1600x900) for @tgstack/primitives: crisp glowing OKLCH color spectrum arc intersecting geometric UUIDv7 crystalline blocks and WCAG contrast ratio lines on a deep obsidian #0B0F17 background, refined minimalist tech design -->
 
-- **Source**: `packages/primitives`
-- **Tier**: 1 (Best standalone candidate)
-- **Internal dependencies**: None
+# @tgstack/primitives
 
-## Why publish
-Pure-TypeScript primitives: UUIDv7 / opaque IDs and OKLCH→sRGB color math with WCAG contrast calculations.
+[![PR checks](https://github.com/keyvanarasteh/primitives/actions/workflows/pr.yml/badge.svg)](https://github.com/keyvanarasteh/primitives/actions/workflows/pr.yml)
+[![Publish](https://github.com/keyvanarasteh/primitives/actions/workflows/publish.yml/badge.svg)](https://github.com/keyvanarasteh/primitives/actions/workflows/publish.yml)
+[![npm](https://img.shields.io/npm/v/@tgstack/primitives.svg)](https://www.npmjs.com/package/@tgstack/primitives)
+[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
+[![GitHub](https://img.shields.io/github/stars/keyvanarasteh/primitives?style=flat)](https://github.com/keyvanarasteh/primitives)
 
-## Publish checklist
-- [ ] Write a dedicated `packages/primitives/README.md` documenting ID and color/WCAG APIs.
-- [ ] Add `license` (`Apache-2.0`), `keywords`, and `homepage` in `tools/publish-prep.mjs`.
-- [ ] Emit `dist/*.js` + `dist/*.d.ts` for Node/tsc compatibility alongside Bun.
-- [ ] Set `publishConfig: { "registry": "https://registry.npmjs.org", "access": "public" }`.
-- [ ] Verify `bun add` and `npm publish --dry-run`.
+Pure-TS primitives: time-ordered UUIDv7 / opaque IDs and OKLCH-to-sRGB color math with WCAG contrast calculations.
+
+## Why
+
+Time-sortable UUIDv7 identifiers and perceptually uniform OKLCH color/WCAG contrast helpers are tiny building blocks that shouldn’t require heavy npm dependency trees. @tgstack/primitives implements both in pure TypeScript.
+
+## Install
+
+```bash
+bun add @tgstack/primitives
+# or
+npm install @tgstack/primitives
+```
+
+## Abilities
+
+| Module / Feature | Description |
+| --- | --- |
+| `UUIDv7 & Opaque IDs` | Monotonic time-ordered UUIDv7 and URL-safe public IDs |
+| `OKLCH -> sRGB` | Accurate gamut-mapped OKLCH to sRGB color conversion |
+| `WCAG Contrast` | Relative luminance and WCAG AA/AAA contrast ratio checks |
+
+## Development
+
+```bash
+bun install
+bun run typecheck
+bun run test
+bun run build
+```
+
+## Publishing
+
+```bash
+npm login
+npm publish --access public
+```
+
+Or trigger the **Publish Package** GitHub Actions workflow (`.github/workflows/publish.yml`) with npm Trusted Publishing (OIDC) or `NPM_TOKEN`.
+
+## License
+
+Apache-2.0 License. See [LICENSE](LICENSE).
